@@ -1,0 +1,29 @@
+.header {
+    position: sticky;
+    top: 0px;
+    z-index: 111;
+    .wrapper {
+        background: rgb(193, 156, 228);
+    .top_header{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 30px;
+            a {
+                font-size: 22px;
+                font-weight: bold;
+                color: #fff;
+            }
+            input {
+                border-radius: 5px;
+                padding: 10px;
+                width: 300px;
+                border: none;
+            }
+            .cart_icon {
+                color: green;
+                width: 30px;
+                height: 30px
+            }
+        }
+    }
+}
